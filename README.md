@@ -10,12 +10,21 @@ EspHub projects and firmware examples for LILYGO T-Encoder series.
 
 The T-Encoder has no USB-serial chip. Its USB-C port carries the ESP32's UART, so flashing and the serial console need the T-U2T USB-to-TTL adapter that LILYGO sells with it.
 
-## Projects (0)
-
-No native ESP-IDF projects yet. Arduino and PlatformIO-Arduino examples are not carried in this repository; projects added here are native ESP-IDF apps.
+## Projects (1)
 
 | Slug | Name | Boards | EspHub Project ID |
 |---|---|---|---|
+| [t-encoder-led-web](projects/t-encoder-led-web) | T-Encoder LED Web | `lilygo/t-encoder` | `fdc34df1-094b-4d6c-a9b3-8050b7d77328` |
+
+### LILYGO examples not carried
+
+LILYGO's own T-Encoder examples are Arduino/PlatformIO sketches, so they are not carried here; projects in this repository are native ESP-IDF apps.
+
+| Upstream | Path | Licence | What it does |
+|---|---|---|---|
+| [Xinyuan-LilyGO/T-Encoder](https://github.com/Xinyuan-LilyGO/T-Encoder/tree/05fe9fc8402d571215da870d74b911836897fb54) `05fe9fc` | `src/main.cpp`, `example/base` | MIT (AiEsp32RotaryEncoder under `lib/` is GPL-2.0) | Encoder test for the earlier board with discrete RGB LEDs on GPIO27/25/26: green on clockwise, red on counter-clockwise, buzzer on press |
+| same | `example/base_WS2812C` | MIT (same library) | The same test for the current board with two WS2812 LEDs on GPIO25 |
+| same | `example/EspNow_test/T-Encoder_Broadcast`, `T-Encoder_Unicast` | MIT (same library) | ESP-NOW remote dimmer for a LILYGO T-Color receiver: turn for brightness, press for on/off (earlier discrete-LED board) |
 
 ## Local Validation & Build
 

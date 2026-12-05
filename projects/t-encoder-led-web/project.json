@@ -1,0 +1,29 @@
+{
+  "id": "fdc34df1-094b-4d6c-a9b3-8050b7d77328",
+  "name": "T-Encoder LED Web",
+  "description": "Control the two-LED WS2812 ring of a LILYGO T-Encoder from its knob, a web page or EspHub. Click the knob for the next effect (Rainbow, Breathe, Solid, Blink, Candle, Off), hold it for the next color, turn it for brightness, and press and turn it to change the hue; the buzzer clicks on presses and can be muted. The web page sets the effect, color, brightness and sound on the LAN at http://<device-ip>/ or from anywhere at https://<device-slug>.esphub.sh through the EspHub tunnel, signed in with the EspHub account that owns the board, and picks up knob changes every 2 s. EspHub messages (devices_send) and the led console command do the same. Settings survive a restart. Wi-Fi uses the networks saved in EspHub. Flashing and the serial console need LILYGO's T-U2T adapter, because the board has no USB-serial chip.",
+  "boards": [
+    "lilygo/t-encoder"
+  ],
+  "tags": [
+    "interactive",
+    "encoder",
+    "led"
+  ],
+  "author_id": "esphub",
+  "images": [
+    {
+      "file": "images/cover.png",
+      "is_cover": true
+    },
+    {
+      "file": "images/rainbow.png"
+    },
+    {
+      "file": "images/knob-session.png"
+    },
+    {
+      "file": "images/ring-effects.png"
+    }
+  ]
+}
